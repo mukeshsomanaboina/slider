@@ -1,0 +1,40 @@
+.slider-wrapper {
+  position: relative;
+  width: 75%;
+  margin: auto;
+  padding-top: 40px;
+}
+
+.slide-card {
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.slide-card img {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+  margin: auto;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px 14px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 0;     
+}
+
+.arrow.right {
+  right: 0;       
+}
